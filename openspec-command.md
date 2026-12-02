@@ -13,7 +13,7 @@ Commands only, each with **what changes after you run it**. For the full explana
 | `mkdir feedback-management-system` | A new empty project folder is created. |
 | `cd feedback-management-system` | Your terminal moves into that folder. Nothing on disk changes. |
 | `opencode` | OpenCode starts in the project root, so the Agent can see the whole project. No files change. |
-| `openspec init` | Creates the `openspec/` folder with `specs/`, `changes/`, and `config.yaml`. It also adds the slash commands/skills for your AI tool (OpenCode). |
+| `openspec init --scope project --tools opencode` | Creates the `openspec/` folder with `specs/`, `changes/`, and `config.yaml`in local. It also adds the slash commands/skills for your AI tool (OpenCode). |
 | `openspec config profile` | Opens an interactive selection. Your workflow profile setting changes (enable the Expanded workflow). No project files are created yet. |
 | `openspec update` | Refreshes the slash commands/skills in your project to match the selected profile. After this, `new`, `continue`, `verify` etc. show up in autocomplete. |
 
